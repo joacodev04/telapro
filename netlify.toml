@@ -1,0 +1,10 @@
+[build]
+  base = "sistema"
+  command = "npm install && npm run build"
+  publish = "dist"
+
+# SPA fallback so React Router routes (/ordenes, /telas, ...) work on reload
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
